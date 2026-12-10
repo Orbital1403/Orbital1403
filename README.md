@@ -11,24 +11,25 @@ and system integration.
 
 ## grgaGrow — From soil measurements to useful information
 
-A soil-monitoring and garden-management project combining a cloud
-application with planned ESP32 and RS485 sensor integration.
+A soil-monitoring and garden-management project: two RS485 soil
+probes in my lawn, an ESP32-S3 controller and a cloud application.
 
 The application brings together measurement history, weather,
 garden records and alerts, with separate public views and a private
 owner workspace.
 
 My contribution includes defining the garden workflow, deciding
-how readings and uncertainty should be presented, planning hardware
-integration and checking software behaviour.
+how readings and uncertainty should be presented, building and wiring
+the hardware, and checking software and firmware behaviour.
 
 One important design rule: an old reading must not look like a
 current measurement. Missing or unreliable data should remain
 visible and should not support a watering recommendation.
 
-**Status:** Cloud application online. The public demo uses simulated
-readings. Physical sensor integration and the complete device-to-cloud
-path still require verification.
+**Status:** Both probes have been installed in the lawn since
+24 November and send soil moisture and temperature to the cloud over
+Wi-Fi. The readings are public on a live page. The probe readings are
+not yet calibrated; pH checks with buffer solutions are next.
 
 [Project notes, application and hardware plan](https://gordangrgic.com/projects/grgagrow/)
 
@@ -52,8 +53,9 @@ machine status before visiting the laundry room.
 My focus is defining meaningful states: a running machine, a finished
 cycle and collected laundry are different facts.
 
-**Status:** Interactive demo with simulated states.
-Live integration is in development.
+**Status:** Home prototype: two electricity meters monitor one washer
+and one dryer, with a private web app for residents. The public demo
+uses simulated machines. A shared-laundry pilot is the next step.
 
 [Explore Our Laundry](https://gordangrgic.com/projects/our-laundry/)
 
