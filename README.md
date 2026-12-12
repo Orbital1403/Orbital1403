@@ -26,10 +26,12 @@ One important design rule: an old reading must not look like a
 current measurement. Missing or unreliable data should remain
 visible and should not support a watering recommendation.
 
-**Status:** Both probes have been installed in the lawn since
-24 November and send soil moisture and temperature to the cloud over
-Wi-Fi. The readings are public on a live page. The probe readings are
-not yet calibrated; pH checks with buffer solutions are next.
+**Status** (checked 12 December 2026): Both probes have been in
+the lawn since 24 November 2026 and report soil moisture and
+temperature over Wi-Fi every 10 minutes. The readings are public on a
+live page. They are not yet validated: moisture is uncalibrated and
+pH is treated as unreliable until it can be checked against a soil
+test kit.
 
 [Project notes, application and hardware plan](https://gordangrgic.com/projects/grgagrow/)
 
