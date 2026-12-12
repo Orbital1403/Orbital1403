@@ -11,9 +11,11 @@ and system integration.
 
 ## grgaGrow — From soil measurements to useful information
 
-<img src="images/grgagrow-controller.webp" width="380" alt="grgaGrow controller enclosure: 12 V supply, ESP32-S3 RS485 board and wiring"> <img src="images/grgagrow-probe.webp" width="380" alt="RS485 soil probe being installed in the lawn">
+<img src="images/grgagrow-enclosure.webp" width="760" alt="grgaGrow controller enclosure: 12 V supply, ESP32-S3 RS485 board, vent and SHT31 sensor">
 
-<sub>Controller enclosure I built and wired · a probe going into the lawn</sub>
+<img src="images/grgagrow-probe.webp" width="380" alt="RS485 soil probe being installed in the lawn">
+
+<sub>The controller enclosure I built and wired, with its vent and SHT31 sensor · a probe going into the lawn</sub>
 
 A soil-monitoring and garden-management project: two RS485 soil
 probes in my lawn, an ESP32-S3 controller and a cloud application.
