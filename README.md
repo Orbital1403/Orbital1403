@@ -37,13 +37,14 @@ test kit.
 
 ## MILA* — A personal audio streamer
 
-A Raspberry Pi audio-streamer project shaped around my music library
-and listening habits.
+A personal audio streamer shaped around my music library and
+listening habits. It started on a Raspberry Pi 5; since December 2026
+it runs on a fanless mini PC with a USB DAC.
 
 I define the requirements and interface behaviour, evaluate changes
 on the device and document problems found during use.
 
-**Status:** Working prototype, under development.
+**Status** (checked 12 December 2026): In daily use, under development.
 
 [Explore MILA*](https://gordangrgic.com/projects/mila/)
 
