@@ -11,6 +11,10 @@ and system integration.
 
 ## grgaGrow — From soil measurements to useful information
 
+<img src="images/grgagrow-controller.webp" width="380" alt="grgaGrow controller enclosure: 12 V supply, ESP32-S3 RS485 board and wiring"> <img src="images/grgagrow-probe.webp" width="380" alt="RS485 soil probe being installed in the lawn">
+
+<sub>Controller enclosure I built and wired · a probe going into the lawn</sub>
+
 A soil-monitoring and garden-management project: two RS485 soil
 probes in my lawn, an ESP32-S3 controller and a cloud application.
 
@@ -37,6 +41,10 @@ test kit.
 
 ## MILA* — A personal audio streamer
 
+<img src="images/mila-hardware.jpg" width="480" alt="MILA streamer setup with touch screen, DAC, linear power supply and active monitors">
+
+<sub>The original Raspberry Pi 5 setup with touch screen, DAC and linear power supply</sub>
+
 A personal audio streamer shaped around my music library and
 listening habits. It started on a Raspberry Pi 5; since December 2026
 it runs on a fanless mini PC with a USB DAC.
@@ -49,6 +57,10 @@ on the device and document problems found during use.
 [Explore MILA*](https://gordangrgic.com/projects/mila/)
 
 ## Our Laundry — Check before carrying the laundry downstairs
+
+<img src="images/our-laundry-illustration.webp" width="420" alt="Illustration: checking the laundry status on a phone">
+
+<sub>Illustration from the project page</sub>
 
 A shared-laundry project exploring how residents can understand
 machine status before visiting the laundry room.
